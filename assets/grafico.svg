@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460">
+<rect width="760" height="460" fill="#0a1626"/>
+<text x="30" y="40" font-family="sans-serif" font-size="20" fill="#eef6ff">ARA 1421 CubeSat — module mass (kg)</text>
+<text x="30" y="98" font-family="sans-serif" font-size="15" fill="#b9d2e8">Structure</text>
+<rect x="220" y="76" width="317.4" height="30" rx="8" fill="#38bdf8"/>
+<text x="549.4" y="98" font-family="sans-serif" font-size="15" fill="#eef6ff">0.31 kg · 19.6%</text>
+<text x="30" y="170" font-family="sans-serif" font-size="15" fill="#b9d2e8">EPS + battery</text>
+<rect x="220" y="148" width="389.0" height="30" rx="8" fill="#38bdf8"/>
+<text x="621.0" y="170" font-family="sans-serif" font-size="15" fill="#eef6ff">0.38 kg · 24.1%</text>
+<text x="30" y="242" font-family="sans-serif" font-size="15" fill="#b9d2e8">OBC + ADCS</text>
+<rect x="220" y="220" width="296.9" height="30" rx="8" fill="#38bdf8"/>
+<text x="528.9" y="242" font-family="sans-serif" font-size="15" fill="#eef6ff">0.29 kg · 18.4%</text>
+<text x="30" y="314" font-family="sans-serif" font-size="15" fill="#b9d2e8">Payload camera</text>
+<rect x="220" y="292" width="430.0" height="30" rx="8" fill="#38bdf8"/>
+<text x="662.0" y="314" font-family="sans-serif" font-size="15" fill="#eef6ff">0.42 kg · 26.6%</text>
+<text x="30" y="386" font-family="sans-serif" font-size="15" fill="#b9d2e8">UHF radio</text>
+<rect x="220" y="364" width="184.3" height="30" rx="8" fill="#38bdf8"/>
+<text x="416.3" y="386" font-family="sans-serif" font-size="15" fill="#eef6ff">0.18 kg · 11.4%</text>
+</svg>
