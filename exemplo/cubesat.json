@@ -1,0 +1,46 @@
+{
+  "bus": {
+    "size_u": 3,
+    "solar_w": 18,
+    "sun_fraction": 0.62,
+    "battery_wh": 40,
+    "tx_power_w": 2,
+    "freq_mhz": 437,
+    "distance_km": 1200,
+    "rx_gain_dbi": 12,
+    "tx_gain_dbi": 0,
+    "sensitivity_dbm": -110
+  },
+  "items": [
+    {
+      "name": "Structure",
+      "mass_kg": 0.31,
+      "power_w": 0,
+      "volume_u": 0.5
+    },
+    {
+      "name": "EPS + battery",
+      "mass_kg": 0.38,
+      "power_w": 0.4,
+      "volume_u": 0.5
+    },
+    {
+      "name": "OBC + ADCS",
+      "mass_kg": 0.29,
+      "power_w": 1.6,
+      "volume_u": 0.5
+    },
+    {
+      "name": "Payload camera",
+      "mass_kg": 0.42,
+      "power_w": 2.5,
+      "volume_u": 1
+    },
+    {
+      "name": "UHF radio",
+      "mass_kg": 0.18,
+      "power_w": 1.2,
+      "volume_u": 0.5
+    }
+  ]
+}
