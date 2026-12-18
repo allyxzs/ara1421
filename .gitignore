@@ -1,0 +1,6 @@
+__pycache__/
+target/
+node_modules/
+dist/
+bin/.ara1421-bin
+*.pyc
